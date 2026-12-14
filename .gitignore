@@ -1,0 +1,6 @@
+.env
+.venv/
+.idea/
+seen_ids.txt
+ngx_log.csv
+holdings.json
